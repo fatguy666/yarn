@@ -1,0 +1,1 @@
+#%#AG_onLoad(function() { if(window.location.href.indexOf("https://www.getyarn.io") != -1){ window.location.href = "https://www.yarn.co"; } }); 
